@@ -1,23 +1,23 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-30T13:24:04.235Z",
+    "generatedAt": "2026-12-31T13:39:55.900Z",
     "facilitatorUrl": "https://api.cdp.coinbase.com/platform/v2/x402"
   },
   "summary": {
     "totalResources": 109,
     "aliveCount": 80,
     "deadCount": 29,
-    "avgLatencyMs": 329,
-    "minLatencyMs": 52,
-    "maxLatencyMs": 832,
+    "avgLatencyMs": 334,
+    "minLatencyMs": 42,
+    "maxLatencyMs": 888,
     "byCategory": {
       "Uncategorized": 100,
       "Facilitators": 9
     },
     "byNetwork": {
       "eip155:8453": 100,
-      "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 32,
+      "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 34,
       "eip155:480": 2,
       "eip155:5042": 4,
       "eip155:137": 12,
@@ -27,11 +27,11 @@
       "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73k": 1,
       "eip155:24101": 1,
       "xrpl:0": 1,
+      "hyperliquid:mainnet": 1,
+      "bsv:mainnet": 1,
       "eip155:43114": 1,
       "eip155:1329": 1,
-      "hyperliquid:mainnet": 1,
       "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=": 1,
-      "bsv:mainnet": 1,
       "base": 8,
       "base-sepolia": 8,
       "solana": 5,
@@ -50,8 +50,8 @@
       "iotex": 1,
       "xdc": 1
     },
-    "indexedAt": "2026-12-30T13:24:04.038Z",
-    "indexDurationMs": 12579,
+    "indexedAt": "2026-12-31T13:39:55.722Z",
+    "indexDurationMs": 13015,
     "indexerVersion": "1.0.0"
   },
   "resources": [
@@ -62,244 +62,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 405,
-        "latencyMs": 349,
-        "checkedAt": "2026-12-30T13:23:51.938Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T06:32:06.191Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://keyring-agent.blockchhub.link/api/send-native",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 317,
-        "checkedAt": "2026-12-30T13:23:51.940Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
-          "maxTimeoutSeconds": 3600
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
-          "maxTimeoutSeconds": 3600,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T13:19:44.616Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://www.api-xpay.com/x402/quote",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 359,
-        "checkedAt": "2026-12-30T13:23:51.941Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "resource": "https://www.api-xpay.com/x402/quote",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T12:59:09.292Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://keyring-agent.blockchhub.link/api/send-token",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 408,
-        "checkedAt": "2026-12-30T13:23:51.942Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
-          "maxTimeoutSeconds": 3600
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
-          "maxTimeoutSeconds": 3600,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T13:21:30.506Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://x402.clashofcoins.com/shop/x402/buy",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 363,
-        "checkedAt": "2026-12-30T13:23:51.943Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x8b29DABD6fBb5A09DAcbC7978eaed66A8540721d",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x8b29DABD6fBb5A09DAcbC7978eaed66A8540721d",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T13:20:13.418Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://www.api-xpay.com/x402/ping",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 222,
-        "checkedAt": "2026-12-30T13:23:52.351Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "resource": "https://www.api-xpay.com/x402/ping",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T12:59:58.498Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 405,
-        "latencyMs": 141,
-        "checkedAt": "2026-12-30T13:23:52.351Z"
+        "latencyMs": 252,
+        "checkedAt": "2026-12-31T13:39:43.903Z"
       },
       "pricing": [
         {
@@ -344,7 +108,205 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T11:32:19.736Z",
+      "lastUpdated": "2026-12-31T00:00:20.011Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://keyring-agent.blockchhub.link/api/send-native",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 289,
+        "checkedAt": "2026-12-31T13:39:43.905Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
+          "maxTimeoutSeconds": 3600
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
+          "maxTimeoutSeconds": 3600,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:02:14.691Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/quote",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 260,
+        "checkedAt": "2026-12-31T13:39:43.907Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "resource": "https://www.api-xpay.com/x402/quote",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:35:13.803Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://keyring-agent.blockchhub.link/api/send-token",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 203,
+        "checkedAt": "2026-12-31T13:39:43.908Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
+          "maxTimeoutSeconds": 3600
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x17cd53C04D707eF0Dd615EF56c633f02915a7905",
+          "maxTimeoutSeconds": 3600,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:03:42.487Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://x402.clashofcoins.com/shop/x402/buy",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 282,
+        "checkedAt": "2026-12-31T13:39:43.909Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x8b29DABD6fBb5A09DAcbC7978eaed66A8540721d",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x8b29DABD6fBb5A09DAcbC7978eaed66A8540721d",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:37:46.09Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/ping",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 184,
+        "checkedAt": "2026-12-31T13:39:44.195Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "resource": "https://www.api-xpay.com/x402/ping",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:35:02.972Z",
       "source": "discovery_api"
     },
     {
@@ -354,8 +316,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 248,
-        "checkedAt": "2026-12-30T13:23:52.352Z"
+        "latencyMs": 230,
+        "checkedAt": "2026-12-31T13:39:44.196Z"
       },
       "pricing": [
         {
@@ -385,7 +347,63 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:59:10.144Z",
+      "lastUpdated": "2026-12-31T13:35:13.932Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": false,
+        "statusCode": 405,
+        "latencyMs": 119,
+        "checkedAt": "2026-12-31T13:39:44.198Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C",
+          "maxTimeoutSeconds": 300
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "payTo": "E4Ff37VnaY4s3WLZm1Ysyhoq3HhL4bFvTHcP5JkspFLK",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "E4Ff37VnaY4s3WLZm1Ysyhoq3HhL4bFvTHcP5JkspFLK",
+          "maxTimeoutSeconds": 300,
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "extra": {
+            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T09:26:52.31Z",
       "source": "discovery_api"
     },
     {
@@ -395,8 +413,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 236,
-        "checkedAt": "2026-12-30T13:23:52.353Z"
+        "latencyMs": 212,
+        "checkedAt": "2026-12-31T13:39:44.199Z"
       },
       "pricing": [
         {
@@ -426,48 +444,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:59:10.43Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://www.api-xpay.com/x402/time",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 253,
-        "checkedAt": "2026-12-30T13:23:52.354Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "resource": "https://www.api-xpay.com/x402/time",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T12:59:10.433Z",
+      "lastUpdated": "2026-12-31T13:35:15.116Z",
       "source": "discovery_api"
     },
     {
@@ -477,8 +454,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 193,
-        "checkedAt": "2026-12-30T13:23:52.607Z"
+        "latencyMs": 219,
+        "checkedAt": "2026-12-31T13:39:44.201Z"
       },
       "pricing": [
         {
@@ -508,7 +485,48 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:59:09.604Z",
+      "lastUpdated": "2026-12-31T13:35:12.03Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/time",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 207,
+        "checkedAt": "2026-12-31T13:39:44.427Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "resource": "https://www.api-xpay.com/x402/time",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:35:14.52Z",
       "source": "discovery_api"
     },
     {
@@ -518,8 +536,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 200,
-        "checkedAt": "2026-12-30T13:23:52.608Z"
+        "latencyMs": 193,
+        "checkedAt": "2026-12-31T13:39:44.427Z"
       },
       "pricing": [
         {
@@ -549,7 +567,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:59:12.422Z",
+      "lastUpdated": "2026-12-31T13:35:13.384Z",
       "source": "discovery_api"
     },
     {
@@ -559,8 +577,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 181,
-        "checkedAt": "2026-12-30T13:23:52.608Z"
+        "latencyMs": 200,
+        "checkedAt": "2026-12-31T13:39:44.428Z"
       },
       "pricing": [
         {
@@ -590,7 +608,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:59:09.635Z",
+      "lastUpdated": "2026-12-31T13:35:14.432Z",
       "source": "discovery_api"
     },
     {
@@ -600,8 +618,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 240,
-        "checkedAt": "2026-12-30T13:23:52.608Z"
+        "latencyMs": 225,
+        "checkedAt": "2026-12-31T13:39:44.428Z"
       },
       "pricing": [
         {
@@ -631,7 +649,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:59:10.571Z",
+      "lastUpdated": "2026-12-31T13:35:13.4Z",
       "source": "discovery_api"
     },
     {
@@ -641,8 +659,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 405,
-        "latencyMs": 590,
-        "checkedAt": "2026-12-30T13:23:52.610Z"
+        "latencyMs": 200,
+        "checkedAt": "2026-12-31T13:39:44.430Z"
       },
       "pricing": [
         {
@@ -669,7 +687,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:19:57.46Z",
+      "lastUpdated": "2026-12-31T13:12:16.856Z",
       "source": "discovery_api"
     },
     {
@@ -679,8 +697,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 442,
-        "checkedAt": "2026-12-30T13:23:53.200Z"
+        "latencyMs": 262,
+        "checkedAt": "2026-12-31T13:39:44.654Z"
       },
       "pricing": [
         {
@@ -707,7 +725,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:21:07.668Z",
+      "lastUpdated": "2026-12-30T13:56:06.186Z",
       "source": "discovery_api"
     },
     {
@@ -717,8 +735,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 406,
-        "checkedAt": "2026-12-30T13:23:53.201Z"
+        "latencyMs": 286,
+        "checkedAt": "2026-12-31T13:39:44.655Z"
       },
       "pricing": [
         {
@@ -745,7 +763,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:20:22.813Z",
+      "lastUpdated": "2026-12-30T13:55:22.091Z",
       "source": "discovery_api"
     },
     {
@@ -755,8 +773,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 458,
-        "checkedAt": "2026-12-30T13:23:53.202Z"
+        "latencyMs": 443,
+        "checkedAt": "2026-12-31T13:39:44.656Z"
       },
       "pricing": [
         {
@@ -783,7 +801,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:21:01.65Z",
+      "lastUpdated": "2026-12-30T13:56:22.079Z",
       "source": "discovery_api"
     },
     {
@@ -793,8 +811,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 458,
-        "checkedAt": "2026-12-30T13:23:53.203Z"
+        "latencyMs": 451,
+        "checkedAt": "2026-12-31T13:39:44.657Z"
       },
       "pricing": [
         {
@@ -821,7 +839,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:21:36.733Z",
+      "lastUpdated": "2026-12-30T13:56:02.001Z",
       "source": "discovery_api"
     },
     {
@@ -831,8 +849,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 477,
-        "checkedAt": "2026-12-30T13:23:53.203Z"
+        "latencyMs": 476,
+        "checkedAt": "2026-12-31T13:39:44.658Z"
       },
       "pricing": [
         {
@@ -859,7 +877,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:19:12.316Z",
+      "lastUpdated": "2026-12-30T13:53:29.016Z",
       "source": "discovery_api"
     },
     {
@@ -869,8 +887,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 101,
-        "checkedAt": "2026-12-30T13:23:53.681Z"
+        "latencyMs": 104,
+        "checkedAt": "2026-12-31T13:39:45.134Z"
       },
       "pricing": [
         {
@@ -897,7 +915,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:21:41.687Z",
+      "lastUpdated": "2026-12-30T13:55:52.076Z",
       "source": "discovery_api"
     },
     {
@@ -907,8 +925,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 404,
-        "latencyMs": 89,
-        "checkedAt": "2026-12-30T13:23:53.681Z"
+        "latencyMs": 61,
+        "checkedAt": "2026-12-31T13:39:45.135Z"
       },
       "pricing": [
         {
@@ -1160,7 +1178,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:05:16.054Z",
+      "lastUpdated": "2026-12-31T13:37:55.354Z",
       "source": "discovery_api"
     },
     {
@@ -1170,8 +1188,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 832,
-        "checkedAt": "2026-12-30T13:23:53.682Z"
+        "latencyMs": 817,
+        "checkedAt": "2026-12-31T13:39:45.136Z"
       },
       "pricing": [
         {
@@ -1220,7 +1238,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T06:34:32.606Z",
+      "lastUpdated": "2026-12-31T01:12:03.187Z",
       "source": "discovery_api"
     },
     {
@@ -1230,8 +1248,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 598,
-        "checkedAt": "2026-12-30T13:23:53.683Z"
+        "latencyMs": 567,
+        "checkedAt": "2026-12-31T13:39:45.137Z"
       },
       "pricing": [
         {
@@ -1260,101 +1278,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:19:25.391Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://www.blockchainiq.co/api/x402/v1/brief",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 469,
-        "checkedAt": "2026-12-30T13:23:53.683Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
-          "maxTimeoutSeconds": 300
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "payTo": "HJF8qQWbgwHM3yzVSnsGDupTaZ2mfpjwwyzUfgqwvZUu",
-          "maxTimeoutSeconds": 300
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:137",
-          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
-          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
-          "maxTimeoutSeconds": 300
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:5042",
-          "asset": "0x3600000000000000000000000000000000000000",
-          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "eip155:137",
-        "eip155:5042"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "payTo": "HJF8qQWbgwHM3yzVSnsGDupTaZ2mfpjwwyzUfgqwvZUu",
-          "maxTimeoutSeconds": 300,
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "extra": {
-            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:137",
-          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:5042",
-          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x3600000000000000000000000000000000000000",
-          "extra": {
-            "name": "USDC",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T07:29:29.168Z",
+      "lastUpdated": "2026-12-31T09:07:20.476Z",
       "source": "discovery_api"
     },
     {
@@ -1364,8 +1288,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 482,
-        "checkedAt": "2026-12-30T13:23:54.514Z"
+        "latencyMs": 581,
+        "checkedAt": "2026-12-31T13:39:45.138Z"
       },
       "pricing": [
         {
@@ -1449,7 +1373,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T06:33:48.435Z",
+      "lastUpdated": "2026-12-31T01:57:07.988Z",
       "source": "discovery_api"
     },
     {
@@ -1459,8 +1383,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 777,
-        "checkedAt": "2026-12-30T13:23:54.515Z"
+        "latencyMs": 718,
+        "checkedAt": "2026-12-31T13:39:45.953Z"
       },
       "pricing": [
         {
@@ -1607,7 +1531,7 @@
           "asset": "BTC",
           "extra": {
             "assetTransferMethod": "bolt11",
-            "invoice": "lnbc50n1p4nf9sfpp5dhxvseumhcuardc33xcgm90n3lnv2hh5xu2pv2dlmjtqhvd97zyqhp53jlcqwdh9d9ej6q0l2d8l2sjlcy56fx6c06qgq6mkwd0rw6pl0sscqzxgxqzfvsp59p48gh972348lcdga9m9t6g8vjmud5m53905k9f5dxhkdr8tus0q9qxpqysgqhxxnrfxuygfnn09szj33cwuef5nf58whxpdjgvxqdh2jfxv7955hq9mpdulkp9fjfffq0ae4kdfa7yfnrctvj4dscptwwh4zwtd640qqtw3u7j",
+            "invoice": "lnbc40n1p4nvxw2pp54f2884h6jav77ka02lg7p9uxezjnccuul4j8qy3jznmrw98umz9shp53jlcqwdh9d9ej6q0l2d8l2sjlcy56fx6c06qgq6mkwd0rw6pl0sscqzxgxqzfvsp5zm3qmhuwnz6u0gxfvr7qqmrdf57hac3yjsz3nug3zfj4hxep2suq9qxpqysgqp662tswx5qewk0kast0nzkx4jnrvqukv9wyttvxlt4qjy5hzzu082rz7nmurprkca4s3wu83gu5utk35uhehtefxqxam6k0u9tut7eqpy0n907",
             "paymentFlow": "upfront",
             "requestBindingParams": {
               "headers": []
@@ -1617,7 +1541,89 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T05:26:33.234Z",
+      "lastUpdated": "2026-12-31T09:00:58.645Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://agi.apify.com/protocols/x402/prepaid-tokens",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 232,
+        "checkedAt": "2026-12-31T13:39:45.954Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x4aAbE17C239eF71c3A26bA7C2b3e0AeBbfC1DF26",
+          "maxTimeoutSeconds": 60
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "payTo": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
+          "maxTimeoutSeconds": 60
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "asset": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "payTo": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x4aAbE17C239eF71c3A26bA7C2b3e0AeBbfC1DF26",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "apifyResumeKey": "5-ZBTaGF3hlcZy6-1VQd1jqHJlpx25HuA9L58lCLK7E",
+            "name": "USD Coin",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
+          "maxTimeoutSeconds": 60,
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "extra": {
+            "apifyResumeKey": "5-ZBTaGF3hlcZy6-1VQd1jqHJlpx25HuA9L58lCLK7E",
+            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
+          "maxTimeoutSeconds": 60,
+          "asset": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "extra": {
+            "apifyResumeKey": "5-ZBTaGF3hlcZy6-1VQd1jqHJlpx25HuA9L58lCLK7E",
+            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:20:38.151Z",
       "source": "discovery_api"
     },
     {
@@ -1627,8 +1633,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 559,
-        "checkedAt": "2026-12-30T13:23:54.516Z"
+        "latencyMs": 551,
+        "checkedAt": "2026-12-31T13:39:45.955Z"
       },
       "pricing": [
         {
@@ -1673,7 +1679,101 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T01:25:08.22Z",
+      "lastUpdated": "2026-12-31T13:28:08.8Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://www.blockchainiq.co/api/x402/v1/brief",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 251,
+        "checkedAt": "2026-12-31T13:39:45.956Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
+          "maxTimeoutSeconds": 300
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "payTo": "HJF8qQWbgwHM3yzVSnsGDupTaZ2mfpjwwyzUfgqwvZUu",
+          "maxTimeoutSeconds": 300
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:137",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
+          "maxTimeoutSeconds": 300
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:5042",
+          "asset": "0x3600000000000000000000000000000000000000",
+          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:5042"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "HJF8qQWbgwHM3yzVSnsGDupTaZ2mfpjwwyzUfgqwvZUu",
+          "maxTimeoutSeconds": 300,
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "extra": {
+            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:137",
+          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:5042",
+          "payTo": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x3600000000000000000000000000000000000000",
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T00:01:40.681Z",
       "source": "discovery_api"
     },
     {
@@ -1683,8 +1783,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 337,
-        "checkedAt": "2026-12-30T13:23:54.517Z"
+        "latencyMs": 226,
+        "checkedAt": "2026-12-31T13:39:45.957Z"
       },
       "pricing": [
         {
@@ -1748,7 +1848,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T06:32:37.113Z",
+      "lastUpdated": "2026-12-31T13:31:10.599Z",
       "source": "discovery_api"
     },
     {
@@ -1758,8 +1858,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 54,
-        "checkedAt": "2026-12-30T13:23:54.517Z"
+        "latencyMs": 58,
+        "checkedAt": "2026-12-31T13:39:46.673Z"
       },
       "pricing": [
         {
@@ -1788,7 +1888,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:46:50.413Z",
+      "lastUpdated": "2026-12-31T12:07:52.768Z",
       "source": "discovery_api"
     },
     {
@@ -1798,8 +1898,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 404,
-        "latencyMs": 45,
-        "checkedAt": "2026-12-30T13:23:55.294Z"
+        "latencyMs": 40,
+        "checkedAt": "2026-12-31T13:39:46.674Z"
       },
       "pricing": [
         {
@@ -2051,7 +2151,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:58:01.331Z",
+      "lastUpdated": "2026-12-31T11:01:45.37Z",
       "source": "discovery_api"
     },
     {
@@ -2061,8 +2161,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 257,
-        "checkedAt": "2026-12-30T13:23:55.294Z"
+        "latencyMs": 241,
+        "checkedAt": "2026-12-31T13:39:46.674Z"
       },
       "pricing": [
         {
@@ -2091,7 +2191,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:15:13.266Z",
+      "lastUpdated": "2026-12-31T13:35:01.119Z",
       "source": "discovery_api"
     },
     {
@@ -2101,8 +2201,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 438,
-        "checkedAt": "2026-12-30T13:23:55.295Z"
+        "latencyMs": 433,
+        "checkedAt": "2026-12-31T13:39:46.675Z"
       },
       "pricing": [
         {
@@ -2171,7 +2271,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T08:25:59.501Z",
+      "lastUpdated": "2026-12-31T08:22:24.233Z",
       "source": "discovery_api"
     },
     {
@@ -2181,8 +2281,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 295,
-        "checkedAt": "2026-12-30T13:23:55.295Z"
+        "latencyMs": 146,
+        "checkedAt": "2026-12-31T13:39:46.676Z"
       },
       "pricing": [
         {
@@ -2211,7 +2311,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:12:31.536Z",
+      "lastUpdated": "2026-12-31T13:27:34.692Z",
       "source": "discovery_api"
     },
     {
@@ -2221,8 +2321,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 405,
-        "latencyMs": 245,
-        "checkedAt": "2026-12-30T13:23:55.296Z"
+        "latencyMs": 135,
+        "checkedAt": "2026-12-31T13:39:47.109Z"
       },
       "pricing": [
         {
@@ -2272,7 +2372,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T10:23:04.076Z",
+      "lastUpdated": "2026-12-31T12:57:03.958Z",
       "source": "discovery_api"
     },
     {
@@ -2282,8 +2382,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 405,
-        "latencyMs": 335,
-        "checkedAt": "2026-12-30T13:23:55.733Z"
+        "latencyMs": 197,
+        "checkedAt": "2026-12-31T13:39:47.110Z"
       },
       "pricing": [
         {
@@ -2325,8 +2425,8 @@
           "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
           "extra": {
             "feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-            "lastValidBlockHeight": "465571703",
-            "recentBlockhash": "2NtJsyi7xSkcctL4sFjE8rjVbcLd4tfxYe56rENcVAJj",
+            "lastValidBlockHeight": "465958295",
+            "recentBlockhash": "5UVQ5HbtuZNdDe7Kxm2qqujwAc6sazGVKP3FxQxkYNGm",
             "transactionVersions": [
               0,
               1
@@ -2334,63 +2434,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:07:29.973Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://glim.sh/api/v1/twitter/search",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 404,
-        "latencyMs": 441,
-        "checkedAt": "2026-12-30T13:23:55.734Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "payTo": "9MkM5Ra48KFcSv9HDQ8sb3C3r5HjouEwGQ6sp1cx1vde",
-          "maxTimeoutSeconds": 300
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xC751344Ee09B5159160173F77D4a1169bCd386A1",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "payTo": "9MkM5Ra48KFcSv9HDQ8sb3C3r5HjouEwGQ6sp1cx1vde",
-          "maxTimeoutSeconds": 300,
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "extra": {
-            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xC751344Ee09B5159160173F77D4a1169bCd386A1",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T00:09:32.72Z",
+      "lastUpdated": "2026-12-31T00:07:53.217Z",
       "source": "discovery_api"
     },
     {
@@ -2400,8 +2444,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 405,
-        "latencyMs": 231,
-        "checkedAt": "2026-12-30T13:23:55.735Z"
+        "latencyMs": 182,
+        "checkedAt": "2026-12-31T13:39:47.111Z"
       },
       "pricing": [
         {
@@ -2464,89 +2508,63 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T04:43:34.043Z",
+      "lastUpdated": "2026-12-31T05:08:57.976Z",
       "source": "discovery_api"
     },
     {
-      "url": "https://agi.apify.com/protocols/x402/prepaid-tokens",
+      "url": "https://glim.sh/api/v1/twitter/search",
       "type": "http",
       "x402Version": 2,
       "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 276,
-        "checkedAt": "2026-12-30T13:23:55.735Z"
+        "isAlive": false,
+        "statusCode": 404,
+        "latencyMs": 633,
+        "checkedAt": "2026-12-31T13:39:47.111Z"
       },
       "pricing": [
         {
           "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x4aAbE17C239eF71c3A26bA7C2b3e0AeBbfC1DF26",
-          "maxTimeoutSeconds": 60
-        },
-        {
-          "scheme": "exact",
           "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
           "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "payTo": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
-          "maxTimeoutSeconds": 60
+          "payTo": "9MkM5Ra48KFcSv9HDQ8sb3C3r5HjouEwGQ6sp1cx1vde",
+          "maxTimeoutSeconds": 300
         },
         {
           "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-          "asset": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-          "payTo": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
-          "maxTimeoutSeconds": 60
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xC751344Ee09B5159160173F77D4a1169bCd386A1",
+          "maxTimeoutSeconds": 300
         }
       ],
       "networksSupported": [
-        "eip155:8453",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:8453"
       ],
       "accepts": [
         {
           "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "9MkM5Ra48KFcSv9HDQ8sb3C3r5HjouEwGQ6sp1cx1vde",
+          "maxTimeoutSeconds": 300,
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "extra": {
+            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
+          }
+        },
+        {
+          "scheme": "exact",
           "network": "eip155:8453",
-          "payTo": "0x4aAbE17C239eF71c3A26bA7C2b3e0AeBbfC1DF26",
-          "maxTimeoutSeconds": 60,
+          "payTo": "0xC751344Ee09B5159160173F77D4a1169bCd386A1",
+          "maxTimeoutSeconds": 300,
           "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
           "extra": {
-            "apifyResumeKey": "kzdmQvUHcO4m4MjXOcfRExBGA9M0-8MPoUpq0tWng5c",
             "name": "USD Coin",
             "version": "2"
           }
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "payTo": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
-          "maxTimeoutSeconds": 60,
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "extra": {
-            "apifyResumeKey": "kzdmQvUHcO4m4MjXOcfRExBGA9M0-8MPoUpq0tWng5c",
-            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "payTo": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
-          "maxTimeoutSeconds": 60,
-          "asset": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-          "extra": {
-            "apifyResumeKey": "kzdmQvUHcO4m4MjXOcfRExBGA9M0-8MPoUpq0tWng5c",
-            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP"
-          }
         }
       ],
-      "lastUpdated": "2026-12-30T09:59:03.841Z",
+      "lastUpdated": "2026-12-31T12:38:40.344Z",
       "source": "discovery_api"
     },
     {
@@ -2556,8 +2574,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 505,
-        "checkedAt": "2026-12-30T13:23:55.736Z"
+        "latencyMs": 465,
+        "checkedAt": "2026-12-31T13:39:47.112Z"
       },
       "pricing": [
         {
@@ -2600,7 +2618,7 @@
           "maxTimeoutSeconds": 600,
           "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
           "extra": {
-            "invoiceId": "1798148694-c8a82860c7f744de-d1290-71296a327bcb7532ed41d5dc",
+            "invoiceId": "1798708095-00c66b37063f482c-d1348-ad1472ef654c664b134cdcff",
             "name": "USD Coin",
             "version": "2"
           }
@@ -2612,7 +2630,7 @@
           "maxTimeoutSeconds": 600,
           "asset": "XRP",
           "extra": {
-            "invoiceId": "1798148694-c8a82860c7f744de-d1290-71296a327bcb7532ed41d5dc",
+            "invoiceId": "1798708095-00c66b37063f482c-d1348-ad1472ef654c664b134cdcff",
             "sourceTag": 26100007
           }
         },
@@ -2623,13 +2641,13 @@
           "maxTimeoutSeconds": 600,
           "asset": "524C555344000000000000000000000000000000",
           "extra": {
-            "invoiceId": "1798148694-c8a82860c7f744de-d1290-71296a327bcb7532ed41d5dc",
+            "invoiceId": "1798708095-00c66b37063f482c-d1348-ad1472ef654c664b134cdcff",
             "issuer": "rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De",
             "sourceTag": 804681468
           }
         }
       ],
-      "lastUpdated": "2026-12-24T21:34:54.945Z",
+      "lastUpdated": "2026-12-31T08:58:15.479Z",
       "source": "discovery_api"
     },
     {
@@ -2639,8 +2657,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 405,
-        "latencyMs": 187,
-        "checkedAt": "2026-12-30T13:23:56.242Z"
+        "latencyMs": 171,
+        "checkedAt": "2026-12-31T13:39:47.745Z"
       },
       "pricing": [
         {
@@ -2667,7 +2685,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:30:07.248Z",
+      "lastUpdated": "2026-12-31T12:30:16.267Z",
       "source": "discovery_api"
     },
     {
@@ -2677,8 +2695,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 397,
-        "checkedAt": "2026-12-30T13:23:56.242Z"
+        "latencyMs": 381,
+        "checkedAt": "2026-12-31T13:39:47.745Z"
       },
       "pricing": [
         {
@@ -2773,69 +2791,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T09:17:27.433Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://stableenrich.dev/api/fullenrich/people-search",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 405,
-        "latencyMs": 207,
-        "checkedAt": "2026-12-30T13:23:56.243Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x325bdF6F7efAB24a2210c48c1b64cAb2eAe1d430",
-          "maxTimeoutSeconds": 300
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "payTo": "8EgACpZ16XWEt7YjJPsh1ZheVRZUGmmwQ8nJdmA1o5w4",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x325bdF6F7efAB24a2210c48c1b64cAb2eAe1d430",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "payTo": "8EgACpZ16XWEt7YjJPsh1ZheVRZUGmmwQ8nJdmA1o5w4",
-          "maxTimeoutSeconds": 300,
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "extra": {
-            "feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-            "lastValidBlockHeight": "463932424",
-            "recentBlockhash": "FWBBRFLXTXsVVRkzX3ytyMh1FCN7dcAupiFBdDN3ivjd",
-            "transactionVersions": [
-              0,
-              1
-            ]
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-25T23:32:14.338Z",
+      "lastUpdated": "2026-12-31T05:58:10.838Z",
       "source": "discovery_api"
     },
     {
@@ -2845,8 +2801,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 310,
-        "checkedAt": "2026-12-30T13:23:56.243Z"
+        "latencyMs": 115,
+        "checkedAt": "2026-12-31T13:39:47.746Z"
       },
       "pricing": [
         {
@@ -2937,7 +2893,69 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T07:23:12.361Z",
+      "lastUpdated": "2026-12-31T09:51:01.497Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://stableenrich.dev/api/fullenrich/people-search",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": false,
+        "statusCode": 405,
+        "latencyMs": 163,
+        "checkedAt": "2026-12-31T13:39:47.747Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x325bdF6F7efAB24a2210c48c1b64cAb2eAe1d430",
+          "maxTimeoutSeconds": 300
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "payTo": "8EgACpZ16XWEt7YjJPsh1ZheVRZUGmmwQ8nJdmA1o5w4",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x325bdF6F7efAB24a2210c48c1b64cAb2eAe1d430",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "8EgACpZ16XWEt7YjJPsh1ZheVRZUGmmwQ8nJdmA1o5w4",
+          "maxTimeoutSeconds": 300,
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "extra": {
+            "feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+            "lastValidBlockHeight": "463932424",
+            "recentBlockhash": "FWBBRFLXTXsVVRkzX3ytyMh1FCN7dcAupiFBdDN3ivjd",
+            "transactionVersions": [
+              0,
+              1
+            ]
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-25T23:32:14.338Z",
       "source": "discovery_api"
     },
     {
@@ -2947,8 +2965,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 579,
-        "checkedAt": "2026-12-30T13:23:56.244Z"
+        "latencyMs": 537,
+        "checkedAt": "2026-12-31T13:39:47.747Z"
       },
       "pricing": [
         {
@@ -2975,7 +2993,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:16:51.867Z",
+      "lastUpdated": "2026-12-31T07:31:03.274Z",
       "source": "discovery_api"
     },
     {
@@ -2985,8 +3003,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 234,
-        "checkedAt": "2026-12-30T13:23:56.823Z"
+        "latencyMs": 266,
+        "checkedAt": "2026-12-31T13:39:48.285Z"
       },
       "pricing": [
         {
@@ -3015,7 +3033,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:05:29.31Z",
+      "lastUpdated": "2026-12-31T12:05:23.308Z",
       "source": "discovery_api"
     },
     {
@@ -3025,8 +3043,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 208,
-        "checkedAt": "2026-12-30T13:23:56.824Z"
+        "latencyMs": 173,
+        "checkedAt": "2026-12-31T13:39:48.286Z"
       },
       "pricing": [
         {
@@ -3051,14 +3069,14 @@
           "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
           "extra": {
             "name": "USD Coin",
-            "quote_expires_at": 1798618834,
-            "quote_id": "0b2d32906b6245349e1d415cf5f674a7",
+            "quote_expires_at": 1798722129,
+            "quote_id": "3c5b11f1ed3348efb670d10f8dbe2a2d",
             "resourceUrl": "https://ontarioprotocol.com/api/x402/base/gas",
             "version": "2"
           }
         }
       ],
-      "lastUpdated": "2026-12-30T08:15:34.982Z",
+      "lastUpdated": "2026-12-31T12:57:09.309Z",
       "source": "discovery_api"
     },
     {
@@ -3068,8 +3086,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 153,
-        "checkedAt": "2026-12-30T13:23:56.825Z"
+        "latencyMs": 121,
+        "checkedAt": "2026-12-31T13:39:48.287Z"
       },
       "pricing": [
         {
@@ -3098,7 +3116,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T06:08:50.602Z",
+      "lastUpdated": "2026-12-31T08:58:05.101Z",
       "source": "discovery_api"
     },
     {
@@ -3108,8 +3126,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 66,
-        "checkedAt": "2026-12-30T13:23:56.825Z"
+        "latencyMs": 42,
+        "checkedAt": "2026-12-31T13:39:48.287Z"
       },
       "pricing": [
         {
@@ -3138,47 +3156,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T11:31:57.619Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://web.cyberwarex.com/fetch",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 667,
-        "checkedAt": "2026-12-30T13:23:56.826Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T09:23:03.872Z",
+      "lastUpdated": "2026-12-31T13:27:14.674Z",
       "source": "discovery_api"
     },
     {
@@ -3188,8 +3166,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 405,
-        "latencyMs": 191,
-        "checkedAt": "2026-12-30T13:23:57.495Z"
+        "latencyMs": 213,
+        "checkedAt": "2026-12-31T13:39:48.288Z"
       },
       "pricing": [
         {
@@ -3216,7 +3194,201 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:22:15.392Z",
+      "lastUpdated": "2026-12-31T06:21:18.885Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://web.cyberwarex.com/fetch",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 635,
+        "checkedAt": "2026-12-31T13:39:48.551Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T09:23:04.076Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://api.agentsearchhq.com/x402/v1/search",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 229,
+        "checkedAt": "2026-12-31T13:39:48.552Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xC49B157887e51c21CB655f39CF65D6a4c2a4C337",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0xC49B157887e51c21CB655f39CF65D6a4c2a4C337",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T11:46:39.258Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://api.vapinetwork.ai/shim/lifi/tools",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": false,
+        "statusCode": 405,
+        "latencyMs": 188,
+        "checkedAt": "2026-12-31T13:39:48.553Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984",
+          "maxTimeoutSeconds": 120
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984",
+          "maxTimeoutSeconds": 120,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T11:49:01.024Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://api.vapinetwork.ai/shim/lifi/token",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": false,
+        "statusCode": 405,
+        "latencyMs": 193,
+        "checkedAt": "2026-12-31T13:39:48.554Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984",
+          "maxTimeoutSeconds": 120
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984",
+          "maxTimeoutSeconds": 120,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T10:31:31.245Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://gas.apitoll.cloud/v1/base/gas",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 544,
+        "checkedAt": "2026-12-31T13:39:48.554Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xcc69d619E6053F88A4845066518f465bD06Fc96c",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0xcc69d619E6053F88A4845066518f465bD06Fc96c",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T08:58:08.975Z",
       "source": "discovery_api"
     },
     {
@@ -3226,8 +3398,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 296,
-        "checkedAt": "2026-12-30T13:23:57.495Z"
+        "latencyMs": 455,
+        "checkedAt": "2026-12-31T13:39:49.190Z"
       },
       "pricing": [
         {
@@ -3276,83 +3448,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T04:44:54.836Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://api.vapinetwork.ai/shim/lifi/tools",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 405,
-        "latencyMs": 492,
-        "checkedAt": "2026-12-30T13:23:57.496Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984",
-          "maxTimeoutSeconds": 120
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984",
-          "maxTimeoutSeconds": 120,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T10:48:10.405Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://api.vapinetwork.ai/shim/lifi/token",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 405,
-        "latencyMs": 484,
-        "checkedAt": "2026-12-30T13:23:57.496Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984",
-          "maxTimeoutSeconds": 120
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x29A57013BbF3fDBE2cCD6D3612FD45fd7ef27984",
-          "maxTimeoutSeconds": 120,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T07:15:39.192Z",
+      "lastUpdated": "2026-12-31T13:25:44.885Z",
       "source": "discovery_api"
     },
     {
@@ -3362,8 +3458,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 614,
-        "checkedAt": "2026-12-30T13:23:57.496Z"
+        "latencyMs": 527,
+        "checkedAt": "2026-12-31T13:39:49.191Z"
       },
       "pricing": [
         {
@@ -3408,18 +3504,18 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T01:31:30.268Z",
+      "lastUpdated": "2026-12-31T13:34:41.249Z",
       "source": "discovery_api"
     },
     {
-      "url": "https://api.agentsearchhq.com/x402/v1/search",
+      "url": "https://api.kadec0.xyz/v1/serp",
       "type": "http",
       "x402Version": 2,
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 60,
-        "checkedAt": "2026-12-30T13:23:58.111Z"
+        "latencyMs": 79,
+        "checkedAt": "2026-12-31T13:39:49.192Z"
       },
       "pricing": [
         {
@@ -3428,7 +3524,7 @@
           "maxAmountRequired": "0",
           "formattedAmount": "0 USDC",
           "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xC49B157887e51c21CB655f39CF65D6a4c2a4C337",
+          "payTo": "0x4df66B6c140778fe0717880A7c6dDE5Ea53AcDeA",
           "maxTimeoutSeconds": 300
         }
       ],
@@ -3439,7 +3535,7 @@
         {
           "scheme": "exact",
           "network": "eip155:8453",
-          "payTo": "0xC49B157887e51c21CB655f39CF65D6a4c2a4C337",
+          "payTo": "0x4df66B6c140778fe0717880A7c6dDE5Ea53AcDeA",
           "maxTimeoutSeconds": 300,
           "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
           "extra": {
@@ -3448,94 +3544,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T04:30:54.508Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://gas.apitoll.cloud/v1/base/gas",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 607,
-        "checkedAt": "2026-12-30T13:23:58.111Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xcc69d619E6053F88A4845066518f465bD06Fc96c",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xcc69d619E6053F88A4845066518f465bD06Fc96c",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T00:24:16.683Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://fetch.halowerk.com/extract",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 460,
-        "checkedAt": "2026-12-30T13:23:58.112Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "asset": "USDC",
-            "assetTransferMethod": "eip3009",
-            "eip712Domain": {
-              "chainId": 8453,
-              "name": "USD Coin",
-              "verifyingContract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-              "version": "2"
-            },
-            "name": "USD Coin",
-            "network_name": "Base Mainnet",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T00:27:23.95Z",
+      "lastUpdated": "2026-12-31T00:18:47.575Z",
       "source": "discovery_api"
     },
     {
@@ -3545,8 +3554,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 143,
-        "checkedAt": "2026-12-30T13:23:58.112Z"
+        "latencyMs": 160,
+        "checkedAt": "2026-12-31T13:39:49.192Z"
       },
       "pricing": [
         {
@@ -3591,47 +3600,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T09:18:36.706Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://api.kadec0.xyz/v1/serp",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 64,
-        "checkedAt": "2026-12-30T13:23:58.113Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x4df66B6c140778fe0717880A7c6dDE5Ea53AcDeA",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x4df66B6c140778fe0717880A7c6dDE5Ea53AcDeA",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T07:36:14.751Z",
+      "lastUpdated": "2026-12-31T01:32:38.431Z",
       "source": "discovery_api"
     },
     {
@@ -3641,8 +3610,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 58,
-        "checkedAt": "2026-12-30T13:23:58.718Z"
+        "latencyMs": 162,
+        "checkedAt": "2026-12-31T13:39:49.192Z"
       },
       "pricing": [
         {
@@ -3669,7 +3638,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:38:22.973Z",
+      "lastUpdated": "2026-12-31T00:38:38.739Z",
       "source": "discovery_api"
     },
     {
@@ -3679,8 +3648,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 405,
-        "latencyMs": 220,
-        "checkedAt": "2026-12-30T13:23:58.719Z"
+        "latencyMs": 165,
+        "checkedAt": "2026-12-31T13:39:49.718Z"
       },
       "pricing": [
         {
@@ -3722,8 +3691,8 @@
           "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
           "extra": {
             "feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-            "lastValidBlockHeight": "465709688",
-            "recentBlockhash": "Gf13ENhDiGoAek6JjUeH5ku5pnBGiFoxDG65mebgg1Go",
+            "lastValidBlockHeight": "465958295",
+            "recentBlockhash": "5UVQ5HbtuZNdDe7Kxm2qqujwAc6sazGVKP3FxQxkYNGm",
             "transactionVersions": [
               0,
               1
@@ -3731,7 +3700,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T09:38:00.56Z",
+      "lastUpdated": "2026-12-31T00:21:24.72Z",
       "source": "discovery_api"
     },
     {
@@ -3741,8 +3710,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 189,
-        "checkedAt": "2026-12-30T13:23:58.719Z"
+        "latencyMs": 230,
+        "checkedAt": "2026-12-31T13:39:49.719Z"
       },
       "pricing": [
         {
@@ -3769,7 +3738,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:58:48.083Z",
+      "lastUpdated": "2026-12-31T00:58:39.974Z",
       "source": "discovery_api"
     },
     {
@@ -3779,8 +3748,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 412,
-        "checkedAt": "2026-12-30T13:23:58.720Z"
+        "latencyMs": 361,
+        "checkedAt": "2026-12-31T13:39:49.720Z"
       },
       "pricing": [
         {
@@ -3825,7 +3794,249 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T04:58:16.434Z",
+      "lastUpdated": "2026-12-31T00:29:07.607Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://pulse.rdxdata.xyz/v1/pulse/market",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 260,
+        "checkedAt": "2026-12-31T13:39:49.721Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xA0f3bab8f298766610005F2BCcDef6964b40b5e6",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0xA0f3bab8f298766610005F2BCcDef6964b40b5e6",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T04:51:20.541Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://pro-api.coingecko.com/api/v3/x402/onchain/simple/networks/:network/token_price/:addresses",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 86,
+        "checkedAt": "2026-12-31T13:39:49.722Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
+          "maxTimeoutSeconds": 60
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "payTo": "8XhngTRitTcUJMiaDJ6azw8GRSiFPpwhnmV3HYQLHUpL",
+          "maxTimeoutSeconds": 60
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:137",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "8XhngTRitTcUJMiaDJ6azw8GRSiFPpwhnmV3HYQLHUpL",
+          "maxTimeoutSeconds": 60,
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "extra": {
+            "feePayer": "D6ZhtNQ5nT9ZnTHUbqXZsTx5MH2rPFiBBggX4hY1WePM"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:137",
+          "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T12:29:16.503Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://agent.massive.com/v2/reference/news",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 73,
+        "checkedAt": "2026-12-31T13:39:50.081Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x525f6dDcE9aF7a7179D7696aaBfCd5FCd15a21e6",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x525f6dDcE9aF7a7179D7696aaBfCd5FCd15a21e6",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T00:25:42.526Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://fetch.halowerk.com/extract",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 511,
+        "checkedAt": "2026-12-31T13:39:50.082Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "asset": "USDC",
+            "assetTransferMethod": "eip3009",
+            "eip712Domain": {
+              "chainId": 8453,
+              "name": "USD Coin",
+              "verifyingContract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "version": "2"
+            },
+            "name": "USD Coin",
+            "network_name": "Base Mainnet",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T04:28:57.64Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://x402.klimalabs.com/api/catalog",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 148,
+        "checkedAt": "2026-12-31T13:39:50.083Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xf624f9Fe1D3165c5Ca32c7Fbdbf82f4a5b1D2d0e",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0xf624f9Fe1D3165c5Ca32c7Fbdbf82f4a5b1D2d0e",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-07T16:14:16.263Z",
       "source": "discovery_api"
     },
     {
@@ -3835,8 +4046,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 317,
-        "checkedAt": "2026-12-30T13:23:58.721Z"
+        "latencyMs": 164,
+        "checkedAt": "2026-12-31T13:39:50.084Z"
       },
       "pricing": [
         {
@@ -3923,167 +4134,14 @@
       "source": "discovery_api"
     },
     {
-      "url": "https://agent.massive.com/v2/reference/news",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 52,
-        "checkedAt": "2026-12-30T13:23:59.132Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x525f6dDcE9aF7a7179D7696aaBfCd5FCd15a21e6",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x525f6dDcE9aF7a7179D7696aaBfCd5FCd15a21e6",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T02:11:13.395Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://pro-api.coingecko.com/api/v3/x402/onchain/simple/networks/:network/token_price/:addresses",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 117,
-        "checkedAt": "2026-12-30T13:23:59.133Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
-          "maxTimeoutSeconds": 60
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "payTo": "8XhngTRitTcUJMiaDJ6azw8GRSiFPpwhnmV3HYQLHUpL",
-          "maxTimeoutSeconds": 60
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:137",
-          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
-          "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "eip155:137"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "payTo": "8XhngTRitTcUJMiaDJ6azw8GRSiFPpwhnmV3HYQLHUpL",
-          "maxTimeoutSeconds": 60,
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "extra": {
-            "feePayer": "D6ZhtNQ5nT9ZnTHUbqXZsTx5MH2rPFiBBggX4hY1WePM"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:137",
-          "payTo": "0x110cdBba7FE6434Ec4CE3464CC523942ad6Fb784",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T13:03:35.83Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://x402.klimalabs.com/api/catalog",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 238,
-        "checkedAt": "2026-12-30T13:23:59.133Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xf624f9Fe1D3165c5Ca32c7Fbdbf82f4a5b1D2d0e",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xf624f9Fe1D3165c5Ca32c7Fbdbf82f4a5b1D2d0e",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-07T16:14:16.263Z",
-      "source": "discovery_api"
-    },
-    {
       "url": "https://wallet-services-poc-clean-mainnet.3hz-services.workers.dev/fx-rate",
       "type": "http",
       "x402Version": 2,
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 175,
-        "checkedAt": "2026-12-30T13:23:59.134Z"
+        "latencyMs": 183,
+        "checkedAt": "2026-12-31T13:39:50.085Z"
       },
       "pricing": [
         {
@@ -4120,8 +4178,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 402,
-        "checkedAt": "2026-12-30T13:23:59.135Z"
+        "latencyMs": 258,
+        "checkedAt": "2026-12-31T13:39:50.594Z"
       },
       "pricing": [
         {
@@ -4177,7 +4235,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T12:25:54.772Z",
+      "lastUpdated": "2026-12-31T12:27:07.859Z",
       "source": "discovery_api"
     },
     {
@@ -4188,8 +4246,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 276,
-        "checkedAt": "2026-12-30T13:23:59.538Z"
+        "latencyMs": 329,
+        "checkedAt": "2026-12-31T13:39:50.595Z"
       },
       "pricing": [
         {
@@ -4228,54 +4286,14 @@
       "source": "discovery_api"
     },
     {
-      "url": "https://pulse.rdxdata.xyz/v1/pulse/market",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 239,
-        "checkedAt": "2026-12-30T13:23:59.538Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xA0f3bab8f298766610005F2BCcDef6964b40b5e6",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xA0f3bab8f298766610005F2BCcDef6964b40b5e6",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T00:26:17.061Z",
-      "source": "discovery_api"
-    },
-    {
       "url": "https://brasil-dados-api.onrender.com/cambio",
       "type": "http",
       "x402Version": 2,
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 237,
-        "checkedAt": "2026-12-30T13:23:59.539Z"
+        "latencyMs": 128,
+        "checkedAt": "2026-12-31T13:39:50.596Z"
       },
       "pricing": [
         {
@@ -4324,7 +4342,542 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T06:34:19.025Z",
+      "lastUpdated": "2026-12-31T13:36:46.819Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://coingecko.use.x402atlas.com/price",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 322,
+        "checkedAt": "2026-12-31T13:39:50.597Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
+          "maxTimeoutSeconds": 300
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:137",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
+          "maxTimeoutSeconds": 300
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:42161",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
+          "maxTimeoutSeconds": 300
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "payTo": "3nXsChcZGke6xebDPmndNMCt8L3yi6xyN4Pd6q5cQrgv",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "eip155:137",
+        "eip155:42161",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "merchant": "x402Atlas",
+            "name": "USD Coin",
+            "tier": "standard",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:137",
+          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "merchant": "x402Atlas",
+            "name": "USD Coin",
+            "tier": "standard",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "eip155:42161",
+          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
+          "maxTimeoutSeconds": 300,
+          "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+          "extra": {
+            "merchant": "x402Atlas",
+            "name": "USD Coin",
+            "tier": "standard",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "3nXsChcZGke6xebDPmndNMCt8L3yi6xyN4Pd6q5cQrgv",
+          "maxTimeoutSeconds": 300,
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "extra": {
+            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP",
+            "merchant": "x402Atlas",
+            "tier": "standard"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T00:20:42.105Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://api.hyperextend.xyz/v1/candles/BTC/1m/latest",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 551,
+        "checkedAt": "2026-12-31T13:39:50.598Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
+          "maxTimeoutSeconds": 60
+        },
+        {
+          "scheme": "exact",
+          "network": "hyperliquid:mainnet",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "USDC:0x6d1e7cde53ba9467b783cb7c530ce054",
+          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
+          "maxTimeoutSeconds": 60
+        },
+        {
+          "scheme": "batch-settlement",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "hyperliquid:mainnet"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "hyperliquid:mainnet",
+          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
+          "maxTimeoutSeconds": 60,
+          "asset": "USDC:0x6d1e7cde53ba9467b783cb7c530ce054",
+          "extra": {
+            "destinationDex": "spot"
+          }
+        },
+        {
+          "scheme": "batch-settlement",
+          "network": "eip155:8453",
+          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "receiverAuthorizer": "0x3721824a31197dcDD2984cF43b92B6cc8A87c0Fb",
+            "version": "2",
+            "withdrawDelay": 86400
+          }
+        }
+      ],
+      "lastUpdated": "2026-10-28T03:43:28.252Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://api.gaents.com/v1/chat/completions",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": false,
+        "statusCode": 405,
+        "latencyMs": 528,
+        "checkedAt": "2026-12-31T13:39:51.150Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xdc2F6ADd2f30ec398E8bf8ee748C438cE59ED610",
+          "maxTimeoutSeconds": 600
+        },
+        {
+          "scheme": "exact",
+          "network": "bsv:mainnet",
+          "asset": "BSV",
+          "payTo": "1G1twU5ZVmmN6XJs5W16peZC6kz372TV74",
+          "maxTimeoutSeconds": 600
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "bsv:mainnet"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0xdc2F6ADd2f30ec398E8bf8ee748C438cE59ED610",
+          "maxTimeoutSeconds": 600,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "clone_id": "vpsp",
+            "expires_at": 1798667181.988071,
+            "max_tokens": 256,
+            "minimum_charge": {
+              "amount": "1000",
+              "applies": true,
+              "balance": "GET /v1/x402/credit/<your address>",
+              "charge_usd": 0.001,
+              "credited_to": "x402:<your payer address, lowercased> (or the named account on a top-up)",
+              "credited_usd": 0.000815,
+              "how_to_use": "your next x402 call from the same address is paid from this credit when it covers that call's price: sign the quoted amount as usual; it is verified, not settled (no new USDC moves)",
+              "minimum_amount": "1000",
+              "price_usd": 0.000185,
+              "refund": "POST /v1/x402/refund-request {address, issued_at, signature} (signed by your address; the 401 gives the message)",
+              "why": "the x402 facilitator refuses smaller payments (amount_too_low)"
+            },
+            "name": "USD Coin",
+            "price_usd": 0.00018493256249999999,
+            "quote_id": "q_vpsp_1a43218c0c6f4c119103b6f04bf748a4",
+            "rail": "x402_usdc",
+            "signed_quote": {
+              "amounts": {
+                "bsv_tx": 1339,
+                "internal_balance": 185,
+                "x402_usdc": 1000
+              },
+              "clone_id": "vpsp",
+              "expires_at": 1798667181.988071,
+              "max_tokens": 256,
+              "price_usd": 0.00018493256249999999,
+              "quote_id": "q_vpsp_1a43218c0c6f4c119103b6f04bf748a4",
+              "route": "/v1/chat/completions",
+              "sig": "AwyUetCpnAevlOCB_tzJpKUzc7irFaBFCfzxMvu6RL-gmZjKxCFmBu0NFK2Syk2tPwEkTex37b9-2w4Y1Qg6DA",
+              "ts": 1798666581.988071,
+              "upstream_cost_usd": null
+            },
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "bsv:mainnet",
+          "payTo": "1G1twU5ZVmmN6XJs5W16peZC6kz372TV74",
+          "maxTimeoutSeconds": 600,
+          "asset": "BSV",
+          "extra": {
+            "chain": "bsv",
+            "clone_id": "vpsp",
+            "confirmation_policy": "mempool (0-conf)",
+            "expiresAt": "2026-12-30T21:46:21.988Z",
+            "invoiceId": "q_vpsp_1a43218c0c6f4c119103b6f04bf748a4",
+            "lockingScriptHex": "76a914a4b53e4a41e72dd3153d58157f09fa71ecfdd4a288ac",
+            "mode": "brc166",
+            "payloadFormat": {
+              "kind": "p2pkh-rawtx",
+              "note": "resubmit the SAME request with header PAYMENT-SIGNATURE: base64(PaymentPayload); do not broadcast the tx, we do",
+              "rawtx": "hex-encoded, fully signed BSV transaction paying `amount` satoshis to lockingScriptHex; do not broadcast it, we do"
+            },
+            "perCallSats": 1339,
+            "price_usd": 0.00018493256249999999,
+            "quote_id": "q_vpsp_1a43218c0c6f4c119103b6f04bf748a4",
+            "rail": "bsv_tx",
+            "signed_quote": {
+              "amounts": {
+                "bsv_tx": 1339,
+                "internal_balance": 185,
+                "x402_usdc": 1000
+              },
+              "clone_id": "vpsp",
+              "expires_at": 1798667181.988071,
+              "max_tokens": 256,
+              "price_usd": 0.00018493256249999999,
+              "quote_id": "q_vpsp_1a43218c0c6f4c119103b6f04bf748a4",
+              "route": "/v1/chat/completions",
+              "sig": "AwyUetCpnAevlOCB_tzJpKUzc7irFaBFCfzxMvu6RL-gmZjKxCFmBu0NFK2Syk2tPwEkTex37b9-2w4Y1Qg6DA",
+              "ts": 1798666581.988071,
+              "upstream_cost_usd": null
+            },
+            "unit": "satoshi",
+            "usd_per_bsv": 13.82
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-30T21:36:22.113Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://api.opencheap.si/v1/chat/completions",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": false,
+        "statusCode": 405,
+        "latencyMs": 271,
+        "checkedAt": "2026-12-31T13:39:51.151Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xa123E634f9555bf67d028C7e242A942D50dc8f25",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0xa123E634f9555bf67d028C7e242A942D50dc8f25",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:17:57.037Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/rewrite",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": false,
+        "statusCode": 404,
+        "latencyMs": 248,
+        "checkedAt": "2026-12-31T13:39:51.152Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "resource": "https://www.api-xpay.com/x402/rewrite",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:32:03.808Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/sentiment",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": false,
+        "statusCode": 404,
+        "latencyMs": 242,
+        "checkedAt": "2026-12-31T13:39:51.153Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "resource": "https://www.api-xpay.com/x402/sentiment",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T12:57:40.968Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://api.crawlwitness.com/v1/can-use",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 673,
+        "checkedAt": "2026-12-31T13:39:51.154Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xa20F0b8ADf20Ed17a8d27B369B3058afdB71a5C5",
+          "maxTimeoutSeconds": 300
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "payTo": "DEuats4W5mXoX1dZEb693q4Y4GT6mnZiwPjTN2GYFFrd",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0xa20F0b8ADf20Ed17a8d27B369B3058afdB71a5C5",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "DEuats4W5mXoX1dZEb693q4Y4GT6mnZiwPjTN2GYFFrd",
+          "maxTimeoutSeconds": 300,
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "extra": {
+            "feePayer": "79Bz5UMBA9ZSpa2XDDpkTKDqto5ScDgN5o8pRVRJVBLP",
+            "transactionVersions": [
+              0
+            ]
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T00:24:45.826Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://agent.pocket.network/v1/agentsearch-web-search-v1",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 888,
+        "checkedAt": "2026-12-31T13:39:51.828Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xF732ea490c5766071785a2310523f7fA2CEbB829",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0xF732ea490c5766071785a2310523f7fA2CEbB829",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:34:18.483Z",
       "source": "discovery_api"
     },
     {
@@ -4334,8 +4887,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 404,
-        "latencyMs": 266,
-        "checkedAt": "2026-12-30T13:23:59.540Z"
+        "latencyMs": 145,
+        "checkedAt": "2026-12-31T13:39:51.829Z"
       },
       "pricing": [
         {
@@ -4362,18 +4915,18 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T06:40:43.725Z",
+      "lastUpdated": "2026-12-31T06:42:25.272Z",
       "source": "discovery_api"
     },
     {
-      "url": "https://kushbitx.com/api/agentproof-quick-check",
+      "url": "https://agent.pocket.network/v1/package-advisories",
       "type": "http",
       "x402Version": 2,
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 272,
-        "checkedAt": "2026-12-30T13:23:59.540Z"
+        "latencyMs": 877,
+        "checkedAt": "2026-12-31T13:39:51.830Z"
       },
       "pricing": [
         {
@@ -4382,8 +4935,8 @@
           "maxAmountRequired": "0",
           "formattedAmount": "0 USDC",
           "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x0d68028d06af13379C872FEE032568B4Be712f22",
-          "maxTimeoutSeconds": 300
+          "payTo": "0xF732ea490c5766071785a2310523f7fA2CEbB829",
+          "maxTimeoutSeconds": 60
         }
       ],
       "networksSupported": [
@@ -4393,8 +4946,8 @@
         {
           "scheme": "exact",
           "network": "eip155:8453",
-          "payTo": "0x0d68028d06af13379C872FEE032568B4Be712f22",
-          "maxTimeoutSeconds": 300,
+          "payTo": "0xF732ea490c5766071785a2310523f7fA2CEbB829",
+          "maxTimeoutSeconds": 60,
           "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
           "extra": {
             "name": "USD Coin",
@@ -4402,7 +4955,46 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-17T18:39:52.835Z",
+      "lastUpdated": "2026-12-31T13:32:17.851Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://www.api-xpay.com/x402/keywords",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": false,
+        "statusCode": 404,
+        "latencyMs": 199,
+        "checkedAt": "2026-12-31T13:39:51.831Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "resource": "https://www.api-xpay.com/x402/keywords",
+          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T13:32:03.804Z",
       "source": "discovery_api"
     },
     {
@@ -4412,8 +5004,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 134,
-        "checkedAt": "2026-12-30T13:23:59.814Z"
+        "latencyMs": 571,
+        "checkedAt": "2026-12-31T13:39:51.831Z"
       },
       "pricing": [
         {
@@ -4546,537 +5138,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:32:42.681Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://coingecko.use.x402atlas.com/price",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 212,
-        "checkedAt": "2026-12-30T13:23:59.815Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
-          "maxTimeoutSeconds": 300
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:137",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
-          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
-          "maxTimeoutSeconds": 300
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:42161",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
-          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
-          "maxTimeoutSeconds": 300
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "payTo": "3nXsChcZGke6xebDPmndNMCt8L3yi6xyN4Pd6q5cQrgv",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453",
-        "eip155:137",
-        "eip155:42161",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "merchant": "x402Atlas",
-            "name": "USD Coin",
-            "tier": "standard",
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:137",
-          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
-          "extra": {
-            "merchant": "x402Atlas",
-            "name": "USD Coin",
-            "tier": "standard",
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "eip155:42161",
-          "payTo": "0x32793F68dC2EA26BBC75eB900DA120069e8B6d02",
-          "maxTimeoutSeconds": 300,
-          "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
-          "extra": {
-            "merchant": "x402Atlas",
-            "name": "USD Coin",
-            "tier": "standard",
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "payTo": "3nXsChcZGke6xebDPmndNMCt8L3yi6xyN4Pd6q5cQrgv",
-          "maxTimeoutSeconds": 300,
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "extra": {
-            "feePayer": "BENrLoUbndxoNMUS5JXApGMtNykLjFXXixMtpDwDR9SP",
-            "merchant": "x402Atlas",
-            "tier": "standard"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T06:34:52.706Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://api.hyperextend.xyz/v1/candles/BTC/1m/latest",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 454,
-        "checkedAt": "2026-12-30T13:23:59.815Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
-          "maxTimeoutSeconds": 60
-        },
-        {
-          "scheme": "exact",
-          "network": "hyperliquid:mainnet",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "USDC:0x6d1e7cde53ba9467b783cb7c530ce054",
-          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
-          "maxTimeoutSeconds": 60
-        },
-        {
-          "scheme": "batch-settlement",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453",
-        "hyperliquid:mainnet"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "hyperliquid:mainnet",
-          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
-          "maxTimeoutSeconds": 60,
-          "asset": "USDC:0x6d1e7cde53ba9467b783cb7c530ce054",
-          "extra": {
-            "destinationDex": "spot"
-          }
-        },
-        {
-          "scheme": "batch-settlement",
-          "network": "eip155:8453",
-          "payTo": "0x548fC289526ab2F0391D562a723cdA64Bbf1abc4",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "receiverAuthorizer": "0x3721824a31197dcDD2984cF43b92B6cc8A87c0Fb",
-            "version": "2",
-            "withdrawDelay": 86400
-          }
-        }
-      ],
-      "lastUpdated": "2026-10-28T03:43:28.252Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://api.opencheap.si/v1/chat/completions",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 405,
-        "latencyMs": 317,
-        "checkedAt": "2026-12-30T13:23:59.816Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xa123E634f9555bf67d028C7e242A942D50dc8f25",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xa123E634f9555bf67d028C7e242A942D50dc8f25",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T03:20:29.8Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://api.crawlwitness.com/v1/can-use",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 659,
-        "checkedAt": "2026-12-30T13:23:59.816Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xa20F0b8ADf20Ed17a8d27B369B3058afdB71a5C5",
-          "maxTimeoutSeconds": 300
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "payTo": "DEuats4W5mXoX1dZEb693q4Y4GT6mnZiwPjTN2GYFFrd",
-          "maxTimeoutSeconds": 300
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xa20F0b8ADf20Ed17a8d27B369B3058afdB71a5C5",
-          "maxTimeoutSeconds": 300,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "payTo": "DEuats4W5mXoX1dZEb693q4Y4GT6mnZiwPjTN2GYFFrd",
-          "maxTimeoutSeconds": 300,
-          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "extra": {
-            "feePayer": "79Bz5UMBA9ZSpa2XDDpkTKDqto5ScDgN5o8pRVRJVBLP",
-            "transactionVersions": [
-              0
-            ]
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T12:15:41.039Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://agent.pocket.network/v1/agentsearch-web-search-v1",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 445,
-        "checkedAt": "2026-12-30T13:24:00.476Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xF732ea490c5766071785a2310523f7fA2CEbB829",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xF732ea490c5766071785a2310523f7fA2CEbB829",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T13:17:55.084Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://www.api-xpay.com/x402/rewrite",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 404,
-        "latencyMs": 259,
-        "checkedAt": "2026-12-30T13:24:00.477Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "resource": "https://www.api-xpay.com/x402/rewrite",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T12:55:59.955Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://www.api-xpay.com/x402/sentiment",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 404,
-        "latencyMs": 316,
-        "checkedAt": "2026-12-30T13:24:00.478Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "resource": "https://www.api-xpay.com/x402/sentiment",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T12:55:59.885Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://theartillerist.com/api/v1/x402-trial",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 345,
-        "checkedAt": "2026-12-30T13:24:00.478Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "base",
-          "maxAmountRequired": "1000",
-          "formattedAmount": "0.001 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xf69586f5E0e5B3b105A1937364D8B299877c9735",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xf69586f5E0e5B3b105A1937364D8B299877c9735",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T06:33:59.381Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://www.api-xpay.com/x402/keywords",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 404,
-        "latencyMs": 275,
-        "checkedAt": "2026-12-30T13:24:00.479Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "resource": "https://www.api-xpay.com/x402/keywords",
-          "payTo": "0x589a2314a2E05F45e40C4823Da3Ba58D421dB3d8",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T12:21:36.609Z",
-      "source": "discovery_api"
-    },
-    {
-      "url": "https://agent.pocket.network/v1/package-advisories",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 438,
-        "checkedAt": "2026-12-30T13:24:00.922Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xF732ea490c5766071785a2310523f7fA2CEbB829",
-          "maxTimeoutSeconds": 60
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xF732ea490c5766071785a2310523f7fA2CEbB829",
-          "maxTimeoutSeconds": 60,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T13:13:14.015Z",
+      "lastUpdated": "2026-12-31T00:32:40.051Z",
       "source": "discovery_api"
     },
     {
@@ -5086,8 +5148,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 404,
-        "latencyMs": 487,
-        "checkedAt": "2026-12-30T13:24:00.923Z"
+        "latencyMs": 502,
+        "checkedAt": "2026-12-31T13:39:52.716Z"
       },
       "pricing": [
         {
@@ -5135,7 +5197,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:26:16.681Z",
+      "lastUpdated": "2026-12-31T00:26:31.676Z",
       "source": "discovery_api"
     },
     {
@@ -5145,8 +5207,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 655,
-        "checkedAt": "2026-12-30T13:24:00.924Z"
+        "latencyMs": 638,
+        "checkedAt": "2026-12-31T13:39:52.717Z"
       },
       "pricing": [
         {
@@ -5175,7 +5237,115 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:33:27.295Z",
+      "lastUpdated": "2026-12-31T07:09:14.114Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://api.chit402.com/v1/chat/completions",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 827,
+        "checkedAt": "2026-12-31T13:39:52.718Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "2000",
+          "formattedAmount": "0.002 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x23f713411c30BBd9A989c9cbC22EB0b55F7f7334",
+          "maxTimeoutSeconds": 120
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "maxAmountRequired": "2000",
+          "formattedAmount": "0.000000000000002 EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "payTo": "ALLdmmAsbUnhHS7x2556449syP5Wz73Gng4gzzLHqsC7",
+          "maxTimeoutSeconds": 120
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "2000",
+          "payTo": "0x23f713411c30BBd9A989c9cbC22EB0b55F7f7334",
+          "maxTimeoutSeconds": 120,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "expiresAt": 1798677158935,
+            "name": "USD Coin",
+            "nonce": "0x4ee9663c9bd77f98bc659316288ce5d20dcca40c7d6c10371d5003490bcedb36",
+            "taskId": "chit-403514cc-ecd6-496e-8e85-e6e58cb8890d",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "maxAmountRequired": "2000",
+          "payTo": "ALLdmmAsbUnhHS7x2556449syP5Wz73Gng4gzzLHqsC7",
+          "maxTimeoutSeconds": 120,
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "extra": {
+            "expiresAt": 1798677158935,
+            "feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+            "nonce": "0x2806526201f08f78b3b0db8cb01f7fd0a151fe6716dd058b83cb3accb891245e",
+            "taskId": "chit-403514cc-ecd6-496e-8e85-e6e58cb8890d"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T00:30:39.229Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://theartillerist.com/api/v1/x402-trial",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 302,
+        "checkedAt": "2026-12-31T13:39:52.719Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "base",
+          "maxAmountRequired": "1000",
+          "formattedAmount": "0.001 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xf69586f5E0e5B3b105A1937364D8B299877c9735",
+          "maxTimeoutSeconds": 60
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0xf69586f5E0e5B3b105A1937364D8B299877c9735",
+          "maxTimeoutSeconds": 60,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-31T00:22:14.589Z",
       "source": "discovery_api"
     },
     {
@@ -5185,8 +5355,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 253,
-        "checkedAt": "2026-12-30T13:24:00.924Z"
+        "latencyMs": 271,
+        "checkedAt": "2026-12-31T13:39:52.719Z"
       },
       "pricing": [
         {
@@ -5259,138 +5429,14 @@
       "source": "discovery_api"
     },
     {
-      "url": "https://api.gaents.com/v1/chat/completions",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": false,
-        "statusCode": 405,
-        "latencyMs": 670,
-        "checkedAt": "2026-12-30T13:24:00.925Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0xdc2F6ADd2f30ec398E8bf8ee748C438cE59ED610",
-          "maxTimeoutSeconds": 600
-        },
-        {
-          "scheme": "exact",
-          "network": "bsv:mainnet",
-          "asset": "BSV",
-          "payTo": "1AM3Jan4WyR9oZ7ZquDH6QBEjvmbD2Wz56",
-          "maxTimeoutSeconds": 600
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453",
-        "bsv:mainnet"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0xdc2F6ADd2f30ec398E8bf8ee748C438cE59ED610",
-          "maxTimeoutSeconds": 600,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "clone_id": "vpsp",
-            "expires_at": 1798614138.2763498,
-            "max_tokens": 256,
-            "minimum_charge": {
-              "amount": "1000",
-              "applies": true,
-              "balance": "GET /v1/x402/credit/<your address>",
-              "charge_usd": 0.001,
-              "credited_to": "x402:<your payer address, lowercased> (or the named account on a top-up)",
-              "credited_usd": 0.000815,
-              "how_to_use": "your next x402 call from the same address is paid from this credit when it covers that call's price: sign the quoted amount as usual; it is verified, not settled (no new USDC moves)",
-              "minimum_amount": "1000",
-              "price_usd": 0.000185,
-              "refund": "POST /v1/x402/refund-request {address, issued_at, signature} (signed by your address; the 401 gives the message)",
-              "why": "the x402 facilitator refuses smaller payments (amount_too_low)"
-            },
-            "name": "USD Coin",
-            "price_usd": 0.00018493256249999999,
-            "quote_id": "q_vpsp_2a047002cd16482182f894c9f8596951",
-            "rail": "x402_usdc",
-            "signed_quote": {
-              "amounts": {
-                "bsv_tx": 1330,
-                "internal_balance": 185,
-                "x402_usdc": 1000
-              },
-              "clone_id": "vpsp",
-              "expires_at": 1798614138.2763498,
-              "max_tokens": 256,
-              "price_usd": 0.00018493256249999999,
-              "quote_id": "q_vpsp_2a047002cd16482182f894c9f8596951",
-              "route": "/v1/chat/completions",
-              "sig": "ZsqK9n6bwPQe25-aaSCWxoGrX0eahtyIsRGg7GyolBd3kYzW2i4ykVVhPTFdZDvvalOuW6J-I9X0k2Agv5TMBA",
-              "ts": 1798613538.2763498,
-              "upstream_cost_usd": null
-            },
-            "version": "2"
-          }
-        },
-        {
-          "scheme": "exact",
-          "network": "bsv:mainnet",
-          "payTo": "1AM3Jan4WyR9oZ7ZquDH6QBEjvmbD2Wz56",
-          "maxTimeoutSeconds": 600,
-          "asset": "BSV",
-          "extra": {
-            "chain": "bsv",
-            "clone_id": "vpsp",
-            "confirmation_policy": "mempool (0-conf)",
-            "expiresAt": "2026-12-30T07:02:18.276Z",
-            "invoiceId": "q_vpsp_2a047002cd16482182f894c9f8596951",
-            "lockingScriptHex": "76a91466835fb523572d1953223960641bc0f3bbfab98c88ac",
-            "mode": "brc166",
-            "payloadFormat": {
-              "kind": "p2pkh-rawtx",
-              "note": "resubmit the SAME request with header PAYMENT-SIGNATURE: base64(PaymentPayload); do not broadcast the tx, we do",
-              "rawtx": "hex-encoded, fully signed BSV transaction paying `amount` satoshis to lockingScriptHex; do not broadcast it, we do"
-            },
-            "perCallSats": 1330,
-            "price_usd": 0.00018493256249999999,
-            "quote_id": "q_vpsp_2a047002cd16482182f894c9f8596951",
-            "rail": "bsv_tx",
-            "signed_quote": {
-              "amounts": {
-                "bsv_tx": 1330,
-                "internal_balance": 185,
-                "x402_usdc": 1000
-              },
-              "clone_id": "vpsp",
-              "expires_at": 1798614138.2763498,
-              "max_tokens": 256,
-              "price_usd": 0.00018493256249999999,
-              "quote_id": "q_vpsp_2a047002cd16482182f894c9f8596951",
-              "route": "/v1/chat/completions",
-              "sig": "ZsqK9n6bwPQe25-aaSCWxoGrX0eahtyIsRGg7GyolBd3kYzW2i4ykVVhPTFdZDvvalOuW6J-I9X0k2Agv5TMBA",
-              "ts": 1798613538.2763498,
-              "upstream_cost_usd": null
-            },
-            "unit": "satoshi",
-            "usd_per_bsv": 13.91
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T06:52:18.355Z",
-      "source": "discovery_api"
-    },
-    {
       "url": "https://edgar.apitoll.cloud/v1/edgar/filings",
       "type": "http",
       "x402Version": 2,
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 539,
-        "checkedAt": "2026-12-30T13:24:01.595Z"
+        "latencyMs": 521,
+        "checkedAt": "2026-12-31T13:39:53.546Z"
       },
       "pricing": [
         {
@@ -5435,7 +5481,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T06:33:41.215Z",
+      "lastUpdated": "2026-12-31T13:29:18.78Z",
       "source": "discovery_api"
     },
     {
@@ -5445,8 +5491,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 60,
-        "checkedAt": "2026-12-30T13:24:01.596Z"
+        "latencyMs": 256,
+        "checkedAt": "2026-12-31T13:39:53.547Z"
       },
       "pricing": [
         {
@@ -5475,7 +5521,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:29:45.676Z",
+      "lastUpdated": "2026-12-31T00:29:23.414Z",
       "source": "discovery_api"
     },
     {
@@ -5485,8 +5531,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 238,
-        "checkedAt": "2026-12-30T13:24:01.596Z"
+        "latencyMs": 143,
+        "checkedAt": "2026-12-31T13:39:53.548Z"
       },
       "pricing": [
         {
@@ -5589,7 +5635,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T11:06:24.918Z",
+      "lastUpdated": "2026-12-31T00:33:17.376Z",
       "source": "discovery_api"
     },
     {
@@ -5599,8 +5645,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 61,
-        "checkedAt": "2026-12-30T13:24:01.597Z"
+        "latencyMs": 121,
+        "checkedAt": "2026-12-31T13:39:53.549Z"
       },
       "pricing": [
         {
@@ -5629,7 +5675,47 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T13:11:47.273Z",
+      "lastUpdated": "2026-12-31T12:13:02.931Z",
+      "source": "discovery_api"
+    },
+    {
+      "url": "https://kushbitx.com/api/agentproof-quick-check",
+      "type": "http",
+      "x402Version": 2,
+      "health": {
+        "isAlive": true,
+        "statusCode": 402,
+        "latencyMs": 255,
+        "checkedAt": "2026-12-31T13:39:53.550Z"
+      },
+      "pricing": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "maxAmountRequired": "0",
+          "formattedAmount": "0 USDC",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x0d68028d06af13379C872FEE032568B4Be712f22",
+          "maxTimeoutSeconds": 300
+        }
+      ],
+      "networksSupported": [
+        "eip155:8453"
+      ],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "payTo": "0x0d68028d06af13379C872FEE032568B4Be712f22",
+          "maxTimeoutSeconds": 300,
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "lastUpdated": "2026-12-17T18:39:52.835Z",
       "source": "discovery_api"
     },
     {
@@ -5639,8 +5725,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 225,
-        "checkedAt": "2026-12-30T13:24:01.597Z"
+        "latencyMs": 239,
+        "checkedAt": "2026-12-31T13:39:54.067Z"
       },
       "pricing": [
         {
@@ -5739,7 +5825,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T10:29:02.857Z",
+      "lastUpdated": "2026-12-31T09:27:04.941Z",
       "source": "discovery_api"
     },
     {
@@ -5749,8 +5835,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 404,
-        "latencyMs": 477,
-        "checkedAt": "2026-12-30T13:24:02.135Z"
+        "latencyMs": 448,
+        "checkedAt": "2026-12-31T13:39:54.068Z"
       },
       "pricing": [
         {
@@ -5883,7 +5969,7 @@
           "asset": "BTC",
           "extra": {
             "assetTransferMethod": "bolt11",
-            "invoice": "lnbc50n1p4ngn8cpp5pzdhdzs3eptlgthnua2jcwt4a8rvkazf2xuxkydyran2lrvjjm7shp5lr25cmufepkuxj93zuj2wlhxhajkwwzhy00zv3ne4ca728v8escscqzxgxqzfvsp5ps5c7z3wndxck98z6sme5ldlv0e75dc0nnhnlz73uj0fp3w7fx2q9qxpqysgq93xk74t89m7npp8f3emcfnc2v84jpfeplwjap9kk85nw99n8aklnznr7qdsuq64ayq7j35xgestsl0yun39jjxw44wkntgzqs87faksq2w6f67",
+            "invoice": "lnbc40n1p4nt866pp5clal7zkwwv0t2t2w5z96r6f432973e2uf9drzn92mc479rrrlh7qhp5lr25cmufepkuxj93zuj2wlhxhajkwwzhy00zv3ne4ca728v8escscqzxgxqzfvsp5wm5hk9fh7hfcplg4npnnqpz4uaadvdv5res0hanwfp35ey5yhm5s9qxpqysgqm4dfpw97yjxcd9lzpkeg40aejpree4ypaxxz0cg26t0xy0aln0q9uctq2gnuqcdfccmjwp5464983qk9l700t47yfjt9unwarzshzmqphkq754",
             "paymentFlow": "upfront",
             "requestBindingParams": {
               "headers": [
@@ -5896,7 +5982,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:14:48.68Z",
+      "lastUpdated": "2026-12-31T00:18:35.05Z",
       "source": "discovery_api"
     },
     {
@@ -5906,8 +5992,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 176,
-        "checkedAt": "2026-12-30T13:24:02.135Z"
+        "latencyMs": 172,
+        "checkedAt": "2026-12-31T13:39:54.069Z"
       },
       "pricing": [
         {
@@ -5934,7 +6020,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T00:28:47.902Z",
+      "lastUpdated": "2026-12-31T00:28:54.581Z",
       "source": "discovery_api"
     },
     {
@@ -5944,8 +6030,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 200,
-        "latencyMs": 230,
-        "checkedAt": "2026-12-30T13:24:02.136Z"
+        "latencyMs": 622,
+        "checkedAt": "2026-12-31T13:39:54.070Z"
       },
       "pricing": [
         {
@@ -5994,54 +6080,14 @@
       "source": "discovery_api"
     },
     {
-      "url": "https://fundamental-scores-x402.onrender.com/v1/sample",
-      "type": "http",
-      "x402Version": 2,
-      "health": {
-        "isAlive": true,
-        "statusCode": 402,
-        "latencyMs": 202,
-        "checkedAt": "2026-12-30T13:24:02.137Z"
-      },
-      "pricing": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "maxAmountRequired": "0",
-          "formattedAmount": "0 USDC",
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "payTo": "0x4efa4776c3AB1A5732FAE9d6cc8B7548c4C5426D",
-          "maxTimeoutSeconds": 120
-        }
-      ],
-      "networksSupported": [
-        "eip155:8453"
-      ],
-      "accepts": [
-        {
-          "scheme": "exact",
-          "network": "eip155:8453",
-          "payTo": "0x4efa4776c3AB1A5732FAE9d6cc8B7548c4C5426D",
-          "maxTimeoutSeconds": 120,
-          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "extra": {
-            "name": "USD Coin",
-            "version": "2"
-          }
-        }
-      ],
-      "lastUpdated": "2026-12-30T00:27:36.192Z",
-      "source": "discovery_api"
-    },
-    {
       "url": "https://app.fortiblox.com/api/tokens",
       "type": "http",
       "x402Version": 2,
       "health": {
         "isAlive": true,
         "statusCode": 402,
-        "latencyMs": 733,
-        "checkedAt": "2026-12-30T13:24:02.138Z"
+        "latencyMs": 372,
+        "checkedAt": "2026-12-31T13:39:54.071Z"
       },
       "pricing": [
         {
@@ -6086,7 +6132,7 @@
           }
         }
       ],
-      "lastUpdated": "2026-12-30T01:31:56.516Z",
+      "lastUpdated": "2026-12-31T13:35:10.552Z",
       "source": "discovery_api"
     },
     {
@@ -6099,8 +6145,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 401,
-        "latencyMs": 290,
-        "checkedAt": "2026-12-30T13:24:02.871Z"
+        "latencyMs": 95,
+        "checkedAt": "2026-12-31T13:39:54.692Z"
       },
       "pricing": [],
       "networksSupported": [
@@ -6110,7 +6156,7 @@
         "solana-devnet"
       ],
       "accepts": [],
-      "lastUpdated": "2026-12-30T13:24:04.038Z",
+      "lastUpdated": "2026-12-31T13:39:55.721Z",
       "metadata": {
         "slug": "cdp",
         "logoUrl": "/logos/cdp.png",
@@ -6149,9 +6195,9 @@
       "x402Version": 1,
       "health": {
         "isAlive": false,
-        "latencyMs": 113,
+        "latencyMs": 55,
         "error": "fetch failed",
-        "checkedAt": "2026-12-30T13:24:02.872Z"
+        "checkedAt": "2026-12-31T13:39:54.693Z"
       },
       "pricing": [],
       "networksSupported": [
@@ -6167,7 +6213,7 @@
         "CAIP-2 SVM"
       ],
       "accepts": [],
-      "lastUpdated": "2026-12-30T13:24:04.038Z",
+      "lastUpdated": "2026-12-31T13:39:55.721Z",
       "metadata": {
         "slug": "corbits",
         "logoUrl": "/logos/corbits.png",
@@ -6214,9 +6260,9 @@
       "x402Version": 1,
       "health": {
         "isAlive": false,
-        "latencyMs": 77,
+        "latencyMs": 22,
         "error": "fetch failed",
-        "checkedAt": "2026-12-30T13:24:02.873Z"
+        "checkedAt": "2026-12-31T13:39:54.694Z"
       },
       "pricing": [],
       "networksSupported": [
@@ -6224,7 +6270,7 @@
         "base-sepolia"
       ],
       "accepts": [],
-      "lastUpdated": "2026-12-30T13:24:04.038Z",
+      "lastUpdated": "2026-12-31T13:39:55.721Z",
       "metadata": {
         "slug": "mogami-facilitator",
         "logoUrl": "/logos/logo_mogami_vertical_small.png",
@@ -6263,8 +6309,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 404,
-        "latencyMs": 290,
-        "checkedAt": "2026-12-30T13:24:02.873Z"
+        "latencyMs": 235,
+        "checkedAt": "2026-12-31T13:39:54.695Z"
       },
       "pricing": [],
       "networksSupported": [
@@ -6278,7 +6324,7 @@
         "polygon-amoy"
       ],
       "accepts": [],
-      "lastUpdated": "2026-12-30T13:24:04.038Z",
+      "lastUpdated": "2026-12-31T13:39:55.721Z",
       "metadata": {
         "slug": "openx402",
         "logoUrl": "/logos/openx402.png",
@@ -6322,8 +6368,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 200,
-        "latencyMs": 397,
-        "checkedAt": "2026-12-30T13:24:02.874Z"
+        "latencyMs": 367,
+        "checkedAt": "2026-12-31T13:39:54.696Z"
       },
       "pricing": [],
       "networksSupported": [
@@ -6341,7 +6387,7 @@
         "iotex"
       ],
       "accepts": [],
-      "lastUpdated": "2026-12-30T13:24:04.038Z",
+      "lastUpdated": "2026-12-31T13:39:55.721Z",
       "metadata": {
         "slug": "payai",
         "logoUrl": "/logos/payai.svg",
@@ -6390,8 +6436,8 @@
       "health": {
         "isAlive": true,
         "statusCode": 200,
-        "latencyMs": 301,
-        "checkedAt": "2026-12-30T13:24:03.271Z"
+        "latencyMs": 280,
+        "checkedAt": "2026-12-31T13:39:55.063Z"
       },
       "pricing": [],
       "networksSupported": [
@@ -6399,7 +6445,7 @@
         "base-sepolia"
       ],
       "accepts": [],
-      "lastUpdated": "2026-12-30T13:24:04.038Z",
+      "lastUpdated": "2026-12-31T13:39:55.721Z",
       "metadata": {
         "slug": "treasure-facilitator",
         "logoUrl": "/logos/treasure.png",
@@ -6436,15 +6482,15 @@
       "health": {
         "isAlive": true,
         "statusCode": 200,
-        "latencyMs": 285,
-        "checkedAt": "2026-12-30T13:24:03.272Z"
+        "latencyMs": 276,
+        "checkedAt": "2026-12-31T13:39:55.064Z"
       },
       "pricing": [],
       "networksSupported": [
         "base"
       ],
       "accepts": [],
-      "lastUpdated": "2026-12-30T13:24:04.038Z",
+      "lastUpdated": "2026-12-31T13:39:55.721Z",
       "metadata": {
         "slug": "worldfun-facilitator",
         "logoUrl": "/logos/worldfun.svg",
@@ -6480,8 +6526,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 404,
-        "latencyMs": 239,
-        "checkedAt": "2026-12-30T13:24:03.273Z"
+        "latencyMs": 149,
+        "checkedAt": "2026-12-31T13:39:55.065Z"
       },
       "pricing": [],
       "networksSupported": [
@@ -6489,7 +6535,7 @@
         "solana-devnet"
       ],
       "accepts": [],
-      "lastUpdated": "2026-12-30T13:24:04.038Z",
+      "lastUpdated": "2026-12-31T13:39:55.721Z",
       "metadata": {
         "slug": "x402-facilitator",
         "logoUrl": "/logos/x402-logo.png",
@@ -6527,8 +6573,8 @@
       "health": {
         "isAlive": false,
         "statusCode": 404,
-        "latencyMs": 763,
-        "checkedAt": "2026-12-30T13:24:03.273Z"
+        "latencyMs": 655,
+        "checkedAt": "2026-12-31T13:39:55.066Z"
       },
       "pricing": [],
       "networksSupported": [
@@ -6545,7 +6591,7 @@
         "xdc"
       ],
       "accepts": [],
-      "lastUpdated": "2026-12-30T13:24:04.038Z",
+      "lastUpdated": "2026-12-31T13:39:55.721Z",
       "metadata": {
         "slug": "x402-rs-facilitator",
         "logoUrl": "/logos/x402-rs.svg",
